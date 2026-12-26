@@ -21,7 +21,7 @@ Awtop es una utilidad pequeña para Windows que coloca una ventana elegida por e
 
 ## Uso
 
-1. Descarga o compila `Awtop.exe`.
+1. Descarga [`Awtop.exe`](https://github.com/AngelmzDev/Awtop/releases/latest/download/Awtop.exe) o compílalo tú mismo. No está firmado, así que Windows puede mostrar un aviso la primera vez.
 2. Abre Awtop y pulsa **Actualizar**.
 3. Elige la ventana que quieres mantener visible.
 4. Pulsa **Fijar seleccionada**.
@@ -48,3 +48,7 @@ Con el compilador de .NET Framework incluido en Windows:
 - `awtop-hero.png`: portada original del repositorio.
 
 Para reconstruir el icono desde el PNG, usa `Build-Icon.ps1` con `-SourcePng` y `-DestinationIco`.
+
+## Licencia
+
+[MIT](LICENSE)
